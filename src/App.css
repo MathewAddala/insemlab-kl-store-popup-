@@ -1,0 +1,84 @@
+
+body {
+  font-family: sans-serif;
+  margin: 0;
+}
+
+.App {
+  padding: 20px;
+  text-align: center;
+}
+
+
+.product-list {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.product-item {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 8px;
+  width: 250px;
+  cursor: pointer;
+  background-color: #f9f9f9;
+  transition: box-shadow 0.2s;
+}
+
+.product-item:hover {
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.product-price {
+  font-weight: bold;
+  color: #007BFF;
+}
+
+.popup-overlay {
+  position: fixed; 
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7); 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.popup-content {
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 500px;
+  position: relative; 
+  text-align: left;
+}
+
+.popup-close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.popup-image {
+  width: 100%;
+  max-width: 250px;
+  display: block;
+  margin: 0 auto 20px;
+  border-radius: 5px;
+}
+
+.popup-price {
+    font-size: 1.2rem;
+    color: #007BFF;
+    font-weight: bold;
+}
